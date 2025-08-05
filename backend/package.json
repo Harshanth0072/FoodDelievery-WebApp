@@ -1,0 +1,44 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "server":"nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harshanth0072/FoodDelievery-WebApp-FullStack.git"
+  },
+  "keywords": [
+    "backend",
+    "api",
+    "nodejs",
+    "express",
+    "mongodb",
+    "food-delivery",
+    "harshanth",
+    "react-app"
+  ],
+  "author": "Harshanth",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Harshanth0072/FoodDelievery-WebApp-FullStack/issues"
+  },
+  "homepage": "https://github.com/Harshanth0072/FoodDelievery-WebApp-FullStack#readme",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.0",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10",
+    "parser": "^0.1.4",
+    "stripe": "^18.4.0",
+    "validator": "^13.15.15"
+  }
+}
